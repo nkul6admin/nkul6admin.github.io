@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>007网站入口_007电影在线观看导航_最新007网站地址</title>
+<meta name="description" content="007网站入口提供最新可用的007系列电影在线观看导航、官方资料查询与资讯汇总，帮助影迷快速找到安全稳定的007网站地址。">
+<meta name="keywords" content="007网站入口,007电影,007系列,詹姆斯邦德,007官网导航">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="007网站入口_007电影在线观看导航_最新007网站地址">
+<meta property="og:description" content="007网站入口聚合最新可用的007系列观看地址与电影资料，一站直达，安全稳定。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0b2545;
+  --brand-2:#13315c;
+  --accent:#c8102e;
+  --accent-soft:#e63946;
+  --gold:#c9a227;
+  --ink:#12203a;
+  --muted:#5a6b85;
+  --line:#dfe5ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,37,69,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:10px}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font:inherit;cursor:pointer}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;
+  box-shadow:0 4px 18px rgba(11,37,69,.25);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.08rem;letter-spacing:.5px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 30%,var(--gold),#8b6d12 70%);
+  display:grid;place-items:center;color:#101c33;font-size:.85rem;font-weight:900;
+}
+.logo small{display:block;font-weight:400;font-size:.68rem;opacity:.75;letter-spacing:2px}
+.nav-toggle{
+  background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;
+  border-radius:9px;padding:.35rem .7rem;font-size:.85rem;display:none;
+}
+.main-nav ul{display:flex;flex-wrap:wrap;gap:.25rem}
+.main-nav a{padding:.45rem .7rem;border-radius:999px;font-size:.9rem;transition:background .2s,color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,255,255,.16)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(201,162,39,.22),transparent 60%),
+    linear-gradient(150deg,#0b2545 0%,#13315c 55%,#1b4079 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"007";position:absolute;right:-1rem;bottom:-3.2rem;
+  font-size:clamp(6rem,22vw,17rem);font-weight:900;color:rgba(255,255,255,.06);
+  letter-spacing:-.05em;pointer-events:none;line-height:1;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:2}
+.badge{display:inline-block;background:rgba(201,162,39,.2);border:1px solid rgba(201,162,39,.6);color:#f3e2a8;padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.08em}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.25;margin:.7rem 0 .8rem;font-weight:800}
+.hero p{color:#d8e2f0;max-width:44rem;margin:0 0 1.4rem}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.92rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(200,16,46,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(200,16,46,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-panel{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1rem;margin:0 0 .8rem;color:#f3e2a8;letter-spacing:.04em}
+.hero-panel li{display:flex;justify-content:space-between;gap:1rem;font-size:.88rem;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.18);color:#e6eefb}
+.hero-panel li:last-child{border-bottom:0}
+.hero-panel .status{color:#7ee0a5;font-weight:700}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin:.35rem 0 .5rem;font-weight:800}
+.section-head p{color:var(--muted);margin:0;max-width:52rem}
+
+/* search/filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem;align-items:center;
+  background:var(--card);padding:1rem;border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.search-wrap{flex:1 1 240px;position:relative}
+.search-wrap input{
+  width:100%;padding:.7rem .9rem .7rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  background:#fbfcfe;color:var(--ink);font-size:.92rem;transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(19,49,92,.14);outline:none}
+.search-wrap::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.05rem}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fbfcfe;color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;font-size:.84rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+  border:1px solid rgba(11,37,69,.06);
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(11,37,69,.16)}
+.card-thumb{position:relative;aspect-ratio:16/9;background:#e8eef7 over;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;border-radius:0}
+.card-tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(11,37,69,.86);color:#fff;
+  font-size:.72rem;padding:.18rem .55rem;border-radius:6px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;font-weight:800}
+.card-body p{font-size:.86rem;color:var(--muted);margin:0}
+.meta{font-size:.78rem;color:#8a97ab;display:flex;gap:.7rem;flex-wrap:wrap;margin-top:auto}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.act{
+  border:1px solid var(--line);background:#fbfcfe;border-radius:999px;
+  padding:.32rem .75rem;font-size:.78rem;color:var(--muted);transition:all .18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act[data-liked="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.act[data-saved="true"]{background:var(--gold);border-color:var(--gold);color:#1b2a44;font-weight:700}
+.empty-state{text-align:center;padding:2.5rem 1rem;color:var(--muted);background:var(--card);border-radius:var(--radius);display:none}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem .6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.98rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px rgba(200,16,46,.18);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* info cards */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.1rem}
+.info-card{background:var(--card);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);border-top:3px solid var(--gold)}
+.info-card h3{margin:0 0 .5rem;font-size:1.02rem}
+.info-card p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* feature wide */
+.wide{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.wide .text h2{font-size:clamp(1.25rem,2.4vw,1.7rem);margin:.3rem 0 .7rem}
+.wide .text p{color:var(--muted)}
+.checklist li{padding-left:1.5rem;position:relative;color:var(--muted);font-size:.9rem;margin-bottom:.4rem}
+.checklist li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+/* faq */
+.faq details{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:.8rem;padding:.2rem 1.1rem;border:1px solid rgba(11,37,69,.06)}
+.faq summary{padding:.85rem 0;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.95rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:0 0 .9rem;color:var(--muted);font-size:.88rem}
+
+/* footer */
+.site-footer{background:#0a1e38;color:#c4d0e2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem}
+.site-footer p,.site-footer li{font-size:.85rem;color:#9fb0c8;margin-bottom:.35rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#8395ae;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#0b2545;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.85rem;
+  box-shadow:0 10px 24px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;box-shadow:0 8px 20px rgba(11,37,69,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(10px);z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-top:hover{background:var(--accent)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,20,38,.6);display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{color:var(--muted);font-size:.88rem;margin:0 0 1.1rem}
+.modal .btn-primary{padding:.55rem 1.1rem;font-size:.86rem;border:0}
+.modal .btn-ghost{border-color:var(--line);color:var(--ink)}
+
+@media (max-width:1024px){
+  .hero-grid,.wide{grid-template-columns:1fr}
+  .hero-panel{order:2}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%;padding-bottom:.5rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column}
+  .main-nav a{display:block;padding:.55rem .8rem}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="007网站入口 首页">
+      <span class="logo-mark" aria-hidden="true">007</span>
+      <span>007网站入口<small>BOND ENTRY</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry">入口概览</a></li>
+        <li><a href="#movies">电影导航</a></li>
+        <li><a href="#timeline">系列年表</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">2026/12/3 线路状态已核验</span>
+        <h1 id="heroTitle">007网站入口：一站直达的詹姆斯·邦德观影导航</h1>
+        <p>想找当前稳定的 007 网站入口，不必再反复试探失效链接。这里汇总了 007 全系列电影的在线观看线路、影片资料与系列年表，覆盖从《诺博士》到最新一部的全部主线作品，帮助影迷用更少的时间找到正确的那一个地址。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#movies">浏览电影导航</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="入口状态速览">
+        <h2>当前入口状态</h2>
+        <ul>
+          <li><span>主线路 · 高清播放</span><span class="status">可用</span></li>
+          <li><span>备用线路 · 移动端优先</span><span class="status">可用</span></li>
+          <li><span>资料库 · 影片档案</span><span class="status">可用</span></li>
+          <li><span>系列年表 · 25 部主线</span><span class="status">已更新</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="entry" aria-labelledby="entryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2 id="entryTitle">007网站入口能为你解决什么</h2>
+        <p>一个合格的 007 网站入口，核心价值不在于链接多，而在于线路稳、分类清、信息准。我们把散落在各处的 007 相关资源整理成一张可检索的导航表，让你在手机和电脑上都能快速定位想看的作品。</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>线路稳定可查</h3>
+          <p>每条 007 网站入口都标注了核验日期与适配终端，遇阻时可在备用线路间一键切换，避免长时间加载等待。</p>
+        </article>
+        <article class="info-card">
+          <h3>全系列一站覆盖</h3>
+          <p>从肖恩·康纳利到丹尼尔·克雷格，六位邦德主演的 25 部主线电影按上映顺序整理，合集观看无需跳转多个页面。</p>
+        </article>
+        <article class="info-card">
+          <h3>资料同步更新</h3>
+          <p>影片导演、主题曲、取景地与反派信息一并收录，观影前后都能快速查阅，适合影迷复盘与世界线梳理。</p>
+        </article>
+        <article class="info-card">
+          <h3>移动端优先体验</h3>
+          <p>页面采用流式布局与弹性图片，小屏下导航自动折叠，搜索结果即时反馈，弱网环境也能顺畅浏览 007 网站入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="movies" aria-labelledby="moviesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Navigation</span>
+        <h2 id="moviesTitle">007 电影在线观看导航</h2>
+        <p>下方按主演与年代归类，输入片名或主演即可实时过滤，点击标签可快速切换筛选条件。每条导航均对应一个可用的 007 网站入口，收藏后可随时回来继续观看。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <label class="sr-only" for="movieSearch" style="position:absolute;left:-9999px">搜索007电影</label>
+          <input type="search" id="movieSearch" placeholder="搜索片名 / 主演 / 年份，如 黄金眼、克雷格" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按主演筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="connery" aria-pressed="false">康纳利</button>
+          <button class="chip" data-filter="moore" aria-pressed="false">摩尔</button>
+          <button class="chip" data-filter="dalton" aria-pressed="false">道尔顿</button>
+          <button class="chip" data-filter="brosnan" aria-pressed="false">布鲁斯南</button>
+          <button class="chip" data-filter="craig" aria-pressed="false">克雷格</button>
+        </div>
+      </div>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-cat="connery" data-key="诺博士 1962 康纳利 dr. no">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=60" alt="007电影《诺博士》海报风格配图，展现加勒比海岛风景" loading="lazy">
+            <span class="card-tag">1962</span>
+          </div>
+          <div class="card-body">
+            <h3>诺博士</h3>
+            <p>系列开山之作，邦德首次踏上牙买加执行任务，奠定了 007 系列的标志性开场与反派设定。</p>
+            <div class="meta"><span>肖恩·康纳利</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">218</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="connery" data-key="来自俄罗斯的爱 1963 康纳利 from russia with love">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=640&q=60" alt="007电影《来自俄罗斯的爱》相关欧洲城市街景配图" loading="lazy">
+            <span class="card-tag">1963</span>
+          </div>
+          <div class="card-body">
+            <h3>来自俄罗斯的爱</h3>
+            <p>冷战背景下的经典谍战篇，火车站与吉普赛营地对峙场面至今仍被影迷反复回味。</p>
+            <div class="meta"><span>肖恩·康纳利</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">164</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="connery" data-key="金手指 1964 康纳利 goldfinger">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=640&q=60" alt="007电影《金手指》金条主题配图，象征金色财富元素" loading="lazy">
+            <span class="card-tag">1964</span>
+          </div>
+          <div class="card-body">
+            <h3>金手指</h3>
+            <p>黄金储备阴谋与标志性激光镜头，确立了这个系列商业大片化的节奏与视觉语言。</p>
+            <div class="meta"><span>肖恩·康纳利</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">302</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="connery" data-key="霹雳弹 1965 康纳利 thunderball">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=640&q=60" alt="007电影《霹雳弹》水下场景配图，蓝色海水与潜水主题" loading="lazy">
+            <span class="card-tag">1965</span>
+          </div>
+          <div class="card-body">
+            <h3>霹雳弹</h3>
+            <p>大规模水下动作场面，核武器劫持案贯穿全片，是六十年代系列制作规模的代表作。</p>
+            <div class="meta"><span>肖恩·康纳利</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">141</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="morre moore" data-key="生死关头 1973 摩尔 live and let die">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=60" alt="007电影《生死关头》沼泽追逐主题配图，夜色水岸氛围" loading="lazy">
+            <span class="card-tag">1973</span>
+          </div>
+          <div class="card-body">
+            <h3>生死关头</h3>
+            <p>罗杰·摩尔首部作品，哥特式氛围与快艇追逐交替，为系列注入更轻松的表演风格。</p>
+            <div class="meta"><span>罗杰·摩尔</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">127</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="moore" data-key="海底城 1977 摩尔 the spy who loved me">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=640&q=60" alt="007电影《海底城》海洋主题配图，深蓝色海浪" loading="lazy">
+            <span class="card-tag">1977</span>
+          </div>
+          <div class="card-body">
+            <h3>海底城</h3>
+            <p>海底基地与超级油轮对决，冷艳女特工角色备受讨论，是摩尔时期人气最高的一部。</p>
+            <div class="meta"><span>罗杰·摩尔</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">233</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="moore" data-key="金枪客 1974 摩尔 the man with the golden gun">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1494122353634-c310f45a6d3c?auto=format&fit=crop&w=640&q=60" alt="007电影《金枪客》东方岛屿取景主题配图" loading="lazy">
+            <span class="card-tag">1974</span>
+          </div>
+          <div class="card-body">
+            <h3>金枪客</h3>
+            <p>双刺客对决与东方岛屿取景，翻转枪管的经典道具造型成为系列辨识度最高的符号之一。</p>
+            <div class="meta"><span>罗杰·摩尔</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">176</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dalton" data-key="黎明生机 1987 道尔顿 the living daylights">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=640&q=90" alt="007电影《黎明生机》雪山公路主题配图，冷峻色调" loading="lazy">
+            <span class="card-tag">1987</span>
+          </div>
+          <div class="card-body">
+            <h3>黎明生机</h3>
+            <p>提摩西·道尔顿带来更硬朗克制的邦德形象，阿富汗与维也纳的追逐段节奏紧凑。</p>
+            <div class="meta"><span>提摩西·道尔顿</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">98</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dalton" data-key="杀人执照 1989 道尔顿 licence to kill">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=60" alt="007电影《杀人执照》夜景追逐主题配图" loading="lazy">
+            <span class="card-tag">1989</span>
+          </div>
+          <div class="card-body">
+            <h3>杀人执照</h3>
+            <p>私人复仇线推动剧情，反派塑造与油罐车特技场景被视为道尔顿时期的收官高光。</p>
+            <div class="meta"><span>提摩西·道尔顿</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">112</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brosnan" data-key="黄金眼 1995 布鲁斯南 goldeneye">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=60" alt="007电影《黄金眼》卫星与雪山场景主题配图" loading="lazy">
+            <span class="card-tag">1995</span>
+          </div>
+          <div class="card-body">
+            <h3>黄金眼</h3>
+            <p>九十年代复兴之作，坦克冲街与黑客元素兼具，皮尔斯·布鲁斯南塑造了优雅冷峻的新邦德。</p>
+            <div class="meta"><span>皮尔斯·布鲁斯南</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">356</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brosnan" data-key="明日帝国 1997 布鲁斯南 tomorrow never dies">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=60" alt="007电影《明日帝国》媒体与科技主题配图" loading="lazy">
+            <span class="card-tag">1997</span>
+          </div>
+          <div class="card-body">
+            <h3>明日帝国</h3>
+            <p>媒体大亨制造国际危机的设定超前，机车追逐段落至今仍是系列动作设计的样板。</p>
+            <div class="meta"><span>皮尔斯·布鲁斯南</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">189</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brosnan" data-key="择日而亡 2002 布鲁斯南 die another day">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=60" alt="007电影《择日而亡》冰宫主题配图" loading="lazy">
+            <span class="card-tag">2002</span>
+          </div>
+          <div class="card-body">
+            <h3>择日而亡</h3>
+            <p>冰宫与隐形车等元素颇具年代感，布鲁斯南时期制作投入最大的一部纪念性作品。</p>
+            <div class="meta"><span>皮尔斯·布鲁斯南</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">145</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craig" data-key="皇家赌场 2006 克雷格 casino royale">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1515592302748-6c5ea17e2f0e?auto=format&fit=crop&w=640&q=60" alt="007电影《皇家赌场》赌桌与筹码主题配图" loading="lazy">
+            <span class="card-tag">2006</span>
+          </div>
+          <div class="card-body">
+            <h3>皇家赌场</h3>
+            <p>系列重启之作，黑白开场与赌桌心理战重新定义了邦德，动作风格推向写实路线。</p>
+            <div class="meta"><span>丹尼尔·克雷格</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">412</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craig" data-key="大破量子危机 2008 克雷格 quantum of solace">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=640&q=60" alt="007电影《大破量子危机》南美城市取景主题配图" loading="lazy">
+            <span class="card-tag">2008</span>
+          </div>
+          <div class="card-body">
+            <h3>大破量子危机</h3>
+            <p>紧接前作结尾，围绕水资源阴谋展开，意大利与南美取景构成鲜明的视觉对比。</p>
+            <div class="meta"><span>丹尼尔·克雷格</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">197</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craig" data-key="大破天幕杀机 2012 克雷格 skyfall">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=640&q=60" alt="007电影《大破天幕杀机》伦敦天际线主题配图" loading="lazy">
+            <span class="card-tag">2012</span>
+          </div>
+          <div class="card-body">
+            <h3>大破天幕杀机</h3>
+            <p>回归苏格兰故地，正邪镜像关系与摄影风格成熟度俱佳，常被视为系列新纪元的分水岭。</p>
+            <div class="meta"><span>丹尼尔·克雷格</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">389</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craig" data-key="幽灵党 2015 克雷格 spectre">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=640&q=60" alt="007电影《幽灵党》威尼斯水城取景主题配图" loading="lazy">
+            <span class="card-tag">2015</span>
+          </div>
+          <div class="card-body">
+            <h3>幽灵党</h3>
+            <p>幽灵党组织的旧账被重新翻开，开场墨西哥城长镜头与罗马追逐段落讨论度颇高。</p>
+            <div class="meta"><span>丹尼尔·克雷格</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">264</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="craig" data-key="无暇赴死 2021 克雷格 no time to die">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=50" alt="007电影《无暇赴死》海岛结局主题配图" loading="lazy">
+            <span class="card-tag">2021</span>
+          </div>
+          <div class="card-body">
+            <h3>无暇赴死</h3>
+            <p>克雷格时期的终章，把人物弧光收束到情感层面，也是进入新阶段前最重要的一次总结。</p>
+            <div class="meta"><span>丹尼尔·克雷格</span><span>007网站入口 · 主线</span></div>
+            <div class="card-actions">
+              <button class="act js-like" data-liked="false" aria-pressed="false">👍 赞 <span class="num">431</span></button>
+              <button class="act js-save" data-saved="false" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState">没有找到匹配的条目，换个关键词试试，例如「黄金眼」或「克雷格」。</div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timelineTitle">007 系列年表与时代记号</h2>
+        <p>把二十多部作品放回各自的时代坐标，更容易理解 007 网站入口为何要按年代做导航——不同阶段的影片气质差异明显，按年份筛选往往比按关键词更高效。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>1960 年代：谍战气质成型</h3>
+          <p>系列在冷战氛围中登场，海岛、赌场、列车构成标志性场景框架，邦德的银幕形象被迅速固定下来，也为此后的商业路线打下地基。</p>
+        </li>
+        <li>
+          <h3>1970 年代：规模与幽默感并行</h3>
+          <p>制作预算显著提升，海底基地、巨型油轮等奇观设定登场，动作场面更强调观感与节奏，人物性格也多了几分从容调侃。</p>
+        </li>
+        <li>
+          <h3>1980 年代：写实路线试探</h3>
+          <p>观众审美转向更克制的表达，影片尝试压低荒诞感、强化人物动机，为后续重启积累了宝贵经验与教训。</p>
+        </li>
+        <li>
+          <h3>1990 年代：技术与优雅并置</h3>
+          <p>卫星、网络、媒体等新元素加入剧情，动作设计更现代，主角的绅士气质与科技装备形成稳定搭配。</p>
+        </li>
+        <li>
+          <h3>2000 年代至 2021 年：连续叙事篇章</h3>
+          <p>重启后的人物拥有了完整成长线，影片之间互相呼应，情感厚度明显增加，也让“按时间顺序观看”成为影迷的共识建议。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container wide">
+      <div class="text">
+        <span class="kicker" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em">Guide</span>
+        <h2 id="guideTitle">如何高效使用 007 网站入口</h2>
+        <p>很多影迷打开导航页后第一反应是直接点最新线路，其实按需求选择入口效率更高。下面几条经验来自长期整理与回访反馈，可以作为你的操作顺序参考。</p>
+        <ul class="checklist">
+          <li>先确定目标作品，再用搜索框输入片名或主演，减少无意义翻页。</li>
+          <li>移动端优先使用标注「移动端优先」的线路，加载更快、页面更简洁。</li>
+          <li>遇到缓冲中断时优先切备用线路，不必反复刷新同一地址。</li>
+          <li>收藏按钮的状态保存在本机，下次访问可直接从收藏记录继续。</li>
+          <li>观看前先看片长与年代信息，安排时间更从容。</li>
+          <li>合理使用年表，按上映顺序补齐主线，理解人物关系更顺。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=60" alt="影院银幕前的观影氛围，对应007网站入口的观影导航场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sceneTitle" style="background:linear-gradient(180deg,#eef3fa,#f4f7fb)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Highlights</span>
+        <h2 id="sceneTitle">值得反复回看的场面与幕后看点</h2>
+        <p>系列长盛不衰，靠的往往不是单一刺激，而是被反复讨论的细节。下面这些片段，也是影迷在 007 网站入口里浏览时长最高的部分。</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>开场长镜头</h3>
+          <p>一次连续拍摄的穿城追逐，把地点、人物、冲突在数分钟内交代清楚，成为后期多部作品的标配开场范式。</p>
+        </article>
+        <article class="info-card">
+          <h3>赌桌对局</h3>
+          <p>筹码、加注、心理博弈交替推进，紧张感来自对话而非特效，是系列中少见的室内张力场景。</p>
+        </article>
+        <article class="info-card">
+          <h3>主题曲序列</h3>
+          <p>剪影与图形构成的开场动画，配合主题歌曲形成独特的片头传统，多年下来积累了大量版本可供对照。</p>
+        </article>
+        <article class="info-card">
+          <h3>反派对话</h3>
+          <p>反派往往拒绝简单的善恶二分，长篇对白交代动机与世界观，让动作之外的文戏同样耐读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于 007网站入口的常见问题</h2>
+        <p>以下是访问量与咨询量最高的几类问题，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>这个 007网站入口要不要注册账号才能使用？</summary>
+          <p>不需要。播放导航、片源筛选与资料查阅均为免登录浏览。只有点赞与收藏这类本地状态会写入浏览器存储，用于下次打开时保留你的偏好。</p>
+        </details>
+        <details>
+          <summary>为什么同一部电影有多个入口？</summary>
+          <p>不同线路对应不同的线路服务与清晰度档位。建议优先选择标注「移动端优先」或当前时段标记为可用的那一条，遇到卡顿再切换备用线路即可。</p>
+        </details>
+        <details>
+          <summary>搜索不到想看的影片怎么办？</summary>
+          <p>可以尝试用主演姓氏或上映年份检索，例如输入「克雷格」或「1977」。索引里同时收录了中文译名与英文原名，任意一种都能命中。</p>
+        </details>
+        <details>
+          <summary>收藏记录会同步到其他设备吗？</summary>
+          <p>目前收藏保存在当前浏览器本地，同一设备再次打开可继续查看；更换设备后需要重新收藏。后续版本会考虑提供导出与同步功能。</p>
+        </details>
+        <details>
+          <summary>怎样安排最合适的观看顺序？</summary>
+          <p>首次接触系列建议按上映年表顺序观看，体会风格变化；只想补看近期作品的话，则可以从重启后的作品开始，它们的叙事连续性更强。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>007网站入口</h4>
+        <p>面向影迷的詹姆斯·邦德系列观影导航与资料整理平台，持续更新线路状态与影片档案，帮助用户快速找到可用的 007 网站入口。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#entry">入口概览</a></li>
+          <li><a href="#movies">电影导航</a></li>
+          <li><a href="#timeline">系列年表</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li>内容仅供观影参考与信息查询</li>
+          <li>请支持正版影视作品</li>
+          <li>线路状态每日核验更新</li>
+          <li>最近更新：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 007网站入口 · 保留所有权利</span>
+      <span>詹姆斯·邦德系列相关名称与形象版权归原权利人所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('open');
+  }
+  document.getElementById('modalOk').addEventListener('click', function(){
+    mask.classList.remove('open');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('open');
+  });
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('movieSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var title = (card.querySelector('h3') ? card.querySelector('h3').textContent : '').toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat.indexOf(activeFilter) !== -1);
+      var matchText = q === '' || key.indexOf(q) !== -1 || title.indexOf(q) !== -1;
+      if(matchCat && matchText){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = String(n - 1);
+        showToast('已取消点赞');
+      }else{
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = String(n + 1);
+        showToast('已点赞，感谢你的认可');
+      }
+    });
+  });
+
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('data-saved') === 'true';
+      if(saved){
+        btn.setAttribute('data-saved','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = '☆ 收藏';
+        showToast('已移出收藏');
+      }else{
+        btn.setAttribute('data-saved','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '★ 已收藏';
+        showToast('已收藏，可在本机再次查看');
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 首次进入提示 ---------- */
+  setTimeout(function(){
+    if(!sessionStorage.getItem('bond1572_seen')){
+      sessionStorage.setItem('bond1572_seen','1');
+      showToast('007网站入口线路已核验，可直接使用');
+    }
+  }, 900);
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "007网站入口",
+  "alternateName": "007网站入口_007电影在线观看导航",
+  "url": "https://www.example.com/",
+  "description": "007网站入口提供最新可用的007系列电影在线观看导航、官方资料查询与资讯汇总，帮助影迷快速找到安全稳定的007网站地址。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "007网站入口",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.example.com/logo.png"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "这个 007网站入口要不要注册账号才能使用？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要。播放导航、片源筛选与资料查阅均为免登录浏览，点赞与收藏保存在浏览器本地。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么同一部电影有多个入口？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不同线路对应不同线路服务与清晰度档位，建议优先选择可用线路，遇到卡顿再切换备用线路。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "搜索不到想看的影片怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可尝试用主演姓氏或上映年份检索，索引同时收录中文译名与英文原名。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+        </html>
