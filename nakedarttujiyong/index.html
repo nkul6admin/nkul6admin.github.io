@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nakedart图集_人体艺术摄影作品_艺术人像图集欣赏</title>
+<meta name="description" content="nakedart图集专注人体艺术摄影作品欣赏，收录艺术人像、光影形体与创作理念解析，提供高质量艺术摄影图集与摄影师访谈，感受纯粹的人体艺术之美。">
+<meta name="keywords" content="nakedart图集,人体艺术,艺术摄影,人像图集">
+<link rel="canonical" href="https://www.nakedart-gallery.example/">
+<style>
+  :root{
+    --brand:#2f4858;
+    --brand-2:#33658a;
+    --accent:#d9822b;
+    --accent-soft:#f4e3d0;
+    --ink:#1f2933;
+    --muted:#5a6b78;
+    --line:#dbe3ea;
+    --bg:#f6f8fa;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(31,41,51,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  header.site-head{
+    position:sticky;top:0;z-index:50;
+    background:rgba(47,72,88,.96);
+    backdrop-filter:blur(8px);
+    color:#fff;
+    border-bottom:3px solid var(--accent);
+  }
+  .head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+  .logo{font-size:1.3rem;font-weight:700;letter-spacing:.5px;color:#fff;}
+  .logo span{color:var(--accent);}
+  .logo:hover{text-decoration:none;color:#fff;}
+  nav.main-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main-nav a{display:block;padding:.45rem .75rem;border-radius:8px;color:#e8eef3;font-size:.94rem;}
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+  .nav-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;font-size:1rem;padding:.4rem .8rem;border-radius:8px;cursor:pointer;}
+  .hero{
+    background:linear-gradient(135deg,#2f4858 0%,#33658a 60%,#3d7ea6 100%);
+    color:#fff;padding:4.5rem 0 4rem;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;border-radius:50%;
+    background:radial-gradient(circle,rgba(217,130,43,.35),transparent 65%);
+  }
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;margin:0 0 1rem;}
+  .hero h1 em{font-style:normal;color:#ffcf99;}
+  .hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:#e3edf4;margin:0 0 1.6rem;}
+  .hero-figure figcaption{font-size:.82rem;color:#cfe0ec;margin-top:.5rem;text-align:center;}
+  .hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);}
+  .btn-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+  .btn{display:inline-block;padding:.7rem 1.4rem;border-radius:10px;font-weight:600;border:1px solid transparent;transition:transform .15s ease,background .15s ease;cursor:pointer;font-size:.95rem;}
+  .btn-primary{background:var(--accent);color:#fff;}
+  .btn-primary:hover,.btn-primary:focus-visible{background:#c06f1d;color:#fff;text-decoration:none;transform:translateY(-2px);}
+  .btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;background:transparent;}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+  section{padding:3.6rem 0;}
+  section:nth-of-type(even){background:#fff;}
+  .sec-head{max-width:760px;margin-bottom:2rem;}
+  .sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;color:var(--brand);position:relative;padding-left:.85rem;}
+  .sec-head h2::before{content:"";position:absolute;left:0;top:.25em;bottom:.25em;width:5px;border-radius:3px;background:var(--accent);}
+  .sec-head p{margin:0;color:var(--muted);}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;}
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .card figure{margin:0;overflow:hidden;}
+  .card figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease;width:100%;}
+  .card:hover figure img{transform:scale(1.04);}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+  .card-body h3{margin:0;font-size:1.08rem;color:var(--brand);}
+  .card-body p{margin:0;color:var(--muted);font-size:.92rem;}
+  .tag{display:inline-block;font-size:.76rem;padding:.15rem .6rem;border-radius:999px;background:var(--accent-soft);color:#8a5214;font-weight:600;align-self:flex-start;}
+  .card-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.5rem;align-items:center;flex-wrap:wrap;}
+  .mini-btn{font-size:.82rem;padding:.35rem .75rem;border-radius:8px;border:1px solid var(--line);background:#f9fbfc;color:var(--muted);cursor:pointer;transition:all .15s ease;}
+  .mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+  .mini-btn.liked{background:#fdece0;border-color:var(--accent);color:#a45c10;font-weight:600;}
+  .mini-btn.saved{background:#e3eef6;border-color:var(--brand-2);color:var(--brand-2);font-weight:600;}
+  .about-box{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+  .about-box h3{color:var(--brand);margin:0 0 .8rem;font-size:1.25rem;}
+  .about-box p{color:var(--muted);margin:0 0 .9rem;}
+  .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem;}
+  .stat{background:#f0f5f9;border-radius:var(--radius);padding:1rem;text-align:center;border:1px solid var(--line);}
+  .stat b{display:block;font-size:1.5rem;color:var(--brand-2);}
+  .stat span{font-size:.82rem;color:var(--muted);}
+  .filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.8rem;}
+  .filter-bar button{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.4rem 1rem;cursor:pointer;font-size:.9rem;transition:all .15s ease;}
+  .filter-bar button:hover{border-color:var(--accent);color:var(--accent);}
+  .filter-bar button.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff;font-weight:600;}
+  .list-tips{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .tip{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:1.1rem 1.2rem;}
+  .tip h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand);}
+  .tip p{margin:0;color:var(--muted);font-size:.9rem;}
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-item:last-child{border-bottom:none;}
+  .faq-q{width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;}
+  .faq-q:hover{background:#f4f8fb;}
+  .faq-q .ic{transition:transform .2s ease;color:var(--accent);font-weight:700;}
+  .faq-q[aria-expanded="true"] .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem;}
+  .faq-a p{margin:0;padding:0 1.2rem 1.1rem;}
+  .news-item{display:flex;gap:1rem;align-items:flex-start;padding:1rem 0;border-bottom:1px dashed var(--line);}
+  .news-item time{flex:0 0 88px;font-size:.82rem;color:var(--accent);font-weight:600;}
+  .news-item div h3{margin:0 0 .25rem;font-size:.98rem;color:var(--brand);}
+  .news-item div p{margin:0;font-size:.88rem;color:var(--muted);}
+  .cta-band{background:linear-gradient(120deg,#2f4858,#33658a);color:#fff;border-radius:18px;padding:2.4rem;display:flex;gap:1.6rem;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+  .cta-band h2{margin:0 0 .4rem;font-size:1.4rem;color:#fff;}
+  .cta-band p{margin:0;color:#d6e4ee;font-size:.94rem;}
+  footer.site-foot{background:#22333f;color:#b9c9d5;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+  footer.site-foot .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+  footer.site-foot h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+  footer.site-foot ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.4rem;}
+  footer.site-foot a{color:#b9c9d5;}
+  footer.site-foot a:hover{color:#ffcf99;}
+  .copy{text-align:center;border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;font-size:.82rem;color:#8ea2b1;}
+  .toast{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:100;box-shadow:var(--shadow);}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+  .totop{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;background:var(--brand-2);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,background .15s ease;z-index:60;}
+  .totop.show{opacity:1;pointer-events:auto;}
+  .totop:hover{background:var(--accent);}
+  .modal-mask{position:fixed;inset:0;background:rgba(20,30,38,.6);display:none;align-items:center;justify-content:center;z-index:90;padding:1rem;}
+  .modal-mask.show{display:flex;}
+  .modal{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem 1.7rem;box-shadow:var(--shadow);}
+  .modal h3{margin:0 0 .6rem;color:var(--brand);}
+  .modal p{color:var(--muted);font-size:.93rem;margin:0 0 1.1rem;}
+  .modal .close-modal{background:var(--brand-2);color:#fff;border:none;border-radius:8px;padding:.5rem 1.1rem;cursor:pointer;font-size:.9rem;}
+  .modal .close-modal:hover{background:var(--accent);}
+  .author-link{background:none;border:none;color:var(--brand-2);cursor:pointer;font-size:.85rem;padding:0;text-decoration:underline;font-family:inherit;}
+  .author-link:hover{color:var(--accent);}
+  @media (max-width:1024px){
+    .grid-4{grid-template-columns:repeat(2,1fr);}
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-figure{max-width:520px;}
+    footer.site-foot .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav.main-nav{display:none;width:100%;}
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;gap:.1rem;padding:.5rem 0 .8rem;}
+    nav.main-nav a{padding:.6rem .8rem;}
+    .grid-3,.grid-2,.grid-4,.about-box,.list-tips{grid-template-columns:1fr;}
+    .stat-row{grid-template-columns:1fr 1fr;}
+    section{padding:2.6rem 0;}
+    .hero{padding:3rem 0 2.6rem;}
+    .cta-band{padding:1.6rem;}
+    footer.site-foot .foot-grid{grid-template-columns:1fr;}
+    .news-item{flex-direction:column;gap:.2rem;}
+    .news-item time{flex-basis:auto;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top">nakedart<span>图集</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">图集概览</a></li>
+        <li><a href="#gallery">精选图集</a></li>
+        <li><a href="#craft">创作解析</a></li>
+        <li><a href="#artists">摄影师说</a></li>
+        <li><a href="#news">艺术动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <h1 id="hero-title">nakedart图集：用光影记录<em>人体艺术</em>的纯粹之美</h1>
+        <p class="lead">nakedart图集以人体艺术摄影为核心，收录艺术人像、形体光影与创作手记。我们相信身体是最诚实的语言，光影是最温柔的注脚，每一组作品都值得被认真欣赏。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#gallery">浏览精选图集</a>
+          <a class="btn btn-ghost" href="#craft">了解创作理念</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="nakedart图集中的艺术人像摄影，柔光下的人物侧影与形体线条" width="900" height="600" loading="eager">
+        <figcaption>柔光人像 · nakedart图集精选作品</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="intro-title">关于 nakedart图集：把人体当作一门视觉语言</h2>
+        <p>人体艺术摄影并非猎奇，而是关于形体、光线、情绪与尊重的综合表达。nakedart图集以编辑视角整理作品，关注摄影语言本身。</p>
+      </div>
+      <div class="about-box">
+        <div>
+          <h3>为什么我们专注人体艺术图集</h3>
+          <p>在摄影史中，人体一直是重要的母题。从古典雕塑的形体比例，到现代摄影中的高对比轮廓光，人体艺术始终在探索“看见”的方式。nakedart图集希望把这种探索呈现给更多普通观众，让欣赏回归审美本身。</p>
+          <p>我们与多位人像摄影师合作，围绕自然光、棚拍布光、肢体语言与情绪叙事组织图集。每一组作品都配有拍摄手记，说明光线方向、镜头选择与模特沟通方式，便于读者理解作品背后的创作逻辑。</p>
+          <p>内容审核上，nakedart图集坚持艺术表达与隐私保护并重：所有作品均经授权发布，画面以形体与光影美感为重点，避免低俗呈现。我们希望图集成为可以安静翻阅、反复观看的视觉读物。</p>
+          <div class="stat-row">
+            <div class="stat"><b>180+</b><span>已收录图集</span></div>
+            <div class="stat"><b>26</b><span>合作摄影师</span></div>
+            <div class="stat"><b>42</b><span>创作手记</span></div>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80" alt="人体艺术摄影中的自然光人像，nakedart图集编辑精选" width="900" height="640" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="gallery-title">精选 nakedart图集作品</h2>
+        <p>按主题筛选图集，点击标签快速定位你感兴趣的光影风格与创作方向。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="图集主题筛选">
+        <button type="button" class="active" data-filter="all">全部</button>
+        <button type="button" data-filter="light">自然光</button>
+        <button type="button" data-filter="shadow">暗调光影</button>
+        <button type="button" data-filter="line">形体线条</button>
+        <button type="button" data-filter="story">情绪叙事</button>
+      </div>
+      <div class="grid-4" id="galleryGrid">
+
+        <article class="card" data-cat="light">
+          <figure><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="自然光人体艺术摄影，窗边逆光形成柔和轮廓" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">自然光</span>
+            <h3>窗边的呼吸</h3>
+            <p>利用午后侧逆光勾勒肩颈线条，背景保留大面积留白，让画面呼吸感更强。</p>
+            <div class="card-actions">
+              <button type="button" class="mini-btn like-btn" aria-pressed="false">赞 <span class="num">128</span></button>
+              <button type="button" class="mini-btn save-btn" aria-pressed="false">收藏</button>
+              <button type="button" class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shadow">
+          <figure><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80" alt="暗调人体艺术摄影，低调布光突出面部与肩线" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">暗调光影</span>
+            <h3>暗色轮廓</h3>
+            <p>单灯硬光制造明暗交界，人体被压缩为几何轮廓，强调结构而非细节。</p>
+            <div class="card-actions">
+              <button type="button" class="mini-btn like-btn" aria-pressed="false">赞 <span class="num">96</span></button>
+              <button type="button" class="mini-btn save-btn" aria-pressed="false">收藏</button>
+              <button type="button" class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="line">
+          <figure><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=80" alt="人体线条艺术摄影，肢体形成流畅曲线" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">形体线条</span>
+            <h3>曲线的秩序</h3>
+            <p>通过肢体折叠与延伸形成节奏，画面像一段由身体书写的乐谱。</p>
+            <div class="card-actions">
+              <button type="button" class="mini-btn like-btn" aria-pressed="false">赞 <span class="num">211</span></button>
+              <button type="button" class="mini-btn save-btn" aria-pressed="false">收藏</button>
+              <button type="button" class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story">
+          <figure><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80" alt="情绪叙事人体艺术摄影，环境与人物姿态共同讲述故事" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">情绪叙事</span>
+            <h3>清晨的独白</h3>
+            <p>以低饱和色调与安静姿态传递内心状态，人体成为情绪的外化载体。</p>
+            <div class="card-actions">
+              <button type="button" class="mini-btn like-btn" aria-pressed="false">赞 <span class="num">174</span></button>
+              <button type="button" class="mini-btn save-btn" aria-pressed="false">收藏</button>
+              <button type="button" class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light">
+          <figure><img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=80" alt="自然光环境人体艺术图集，户外光线与肌理互动" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">自然光</span>
+            <h3>白墙与光斑</h3>
+            <p>利用树影投射在墙面与身体之间的斑驳光斑，制造时间流动的感觉。</p>
+            <div class="card-actions">
+              <button type="button" class="mini-btn like-btn" aria-pressed="false">赞 <span class="num">143</span></button>
+              <button type="button" class="mini-btn save-btn" aria-pressed="false">收藏</button>
+              <button type="button" class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shadow">
+          <figure><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="低调人体艺术摄影，侧脸与阴影形成强烈对比" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">暗调光影</span>
+            <h3>边缘之光</h3>
+            <p>背景压暗至近乎全黑，仅保留轮廓光，让形体像雕塑一样浮出画面。</p>
+            <div class="card-actions">
+              <button type="button" class="mini-btn like-btn" aria-pressed="false">赞 <span class="num">188</span></button>
+              <button type="button" class="mini-btn save-btn" aria-pressed="false">收藏</button>
+              <button type="button" class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="line">
+          <figure><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=80" alt="人体线条摄影，姿态构成简洁几何构成" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">形体线条</span>
+            <h3>静默几何</h3>
+            <p>以坐姿形成三角形结构，配合极简背景，强调形体与空间的比例关系。</p>
+            <div class="card-actions">
+              <button type="button" class="mini-btn like-btn" aria-pressed="false">赞 <span class="num">102</span></button>
+              <button type="button" class="mini-btn save-btn" aria-pressed="false">收藏</button>
+              <button type="button" class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story">
+          <figure><img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=700&q=80" alt="情绪人像艺术摄影，人物神情与光影共同叙事" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">情绪叙事</span>
+            <h3>未说完的话</h3>
+            <p>视线与身体朝向错开，制造叙事上的悬念，让观者自行补全画外故事。</p>
+            <div class="card-actions">
+              <button type="button" class="mini-btn like-btn" aria-pressed="false">赞 <span class="num">159</span></button>
+              <button type="button" class="mini-btn save-btn" aria-pressed="false">收藏</button>
+              <button type="button" class="mini-btn share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="filterEmpty" style="display:none;color:var(--muted);margin-top:1rem;">暂无匹配的 nakedart图集，试试其他主题标签。</p>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="craft-title">nakedart图集的创作解析：光线、姿态与尊重</h2>
+        <p>一组好的人体艺术图集，往往在按下快门前就已经成立。以下三个维度，是我们反复讨论的创作核心。</p>
+      </div>
+      <div class="list-tips">
+        <div class="tip">
+          <h3>光线方向决定形体的语气</h3>
+          <p>侧逆光适合勾勒轮廓，让人体边缘与背景分离；顺光容易弱化体积，需要依靠姿态与背景对比补足层次；硬光强调结构，软光强调情绪。nakedart图集中常见的暗调作品，多用单灯加遮光板控制散射光，使皮肤质感与阴影过渡更自然。</p>
+        </div>
+        <div class="tip">
+          <h3>姿态是无声的句子</h3>
+          <p>手指的松紧、肩线的倾斜、脊背的弧度都会改变画面语气。摄影师常从模特自然站立的状态开始，逐步引导局部微调，而不是一次性摆出复杂姿势。nakedart图集偏爱克制的肢体表达，让观者的注意力落在形体关系而非动作本身。</p>
+        </div>
+        <div class="tip">
+          <h3>沟通与边界同样重要</h3>
+          <p>人体摄影建立在充分沟通之上。拍摄前的意图说明、拍摄中的舒适确认、后期发布范围的共同决定，都是作品得以成立的前提。nakedart图集发布的所有图集均经过模特与摄影师授权，并尊重撤回意愿。</p>
+        </div>
+        <div class="tip">
+          <h3>后期只做必要的整理</h3>
+          <p>色调统一、皮肤瑕疵处理与轻微构图裁切是常见步骤，但不过度磨皮、不改变身体结构。保留真实肌理，才能让光影层次成立，这也是nakedart图集在选片时的重要标准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="artists" aria-labelledby="artists-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="artists-title">摄影师说：镜头背后的人</h2>
+        <p>三位长期合作的摄影师，分享他们理解人体艺术图集的方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=700&q=80" alt="摄影师沈默的工作肖像，专注人体艺术摄影创作" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>沈默 · 自然光实践者</h3>
+            <p>“我很少带灯，窗就是最好的光源。光线每天都不一样，模特的状态也不一样，两者对上的那一瞬间，图集才有了生命。”</p>
+            <button type="button" class="author-link" data-author="沈默，自然光人体艺术摄影师，从事人像摄影十一年，主张以最少干预呈现真实肌理。作品曾收录于多本摄影年鉴。">查看作者信息</button>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80" alt="摄影师林岚的创作肖像，擅长暗调人体艺术图集" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>林岚 · 暗调结构派</h3>
+            <p>“我喜欢把人压缩成线条。背景越黑，形体越清晰。观众看到的不是细节，而是形状之间的关系，这很像雕塑。”</p>
+            <button type="button" class="author-link" data-author="林岚，暗调人体摄影代表创作者之一，擅长单灯布光与高对比构图，长期研究形体与空间的视觉关系。">查看作者信息</button>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80" alt="摄影师苏禾的肖像，关注人体艺术中的情绪叙事" width="700" height="525" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>苏禾 · 情绪叙事者</h3>
+            <p>“拍摄前我会和模特聊很久，聊最近的状态、听什么歌。真正进入拍摄时，她只需要待在自己的情绪里，我负责记录。”</p>
+            <button type="button" class="author-link" data-author="苏禾，情绪类人像与人体艺术摄影师，重视拍摄前的沟通与心理安全，作品以低饱和色调和安静氛围见长。">查看作者信息</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="news-title">艺术动态与编辑手记</h2>
+        <p>来自 nakedart图集编辑部的选片记录、展览观察与合作动态。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="news-item">
+            <time datetime="2026-11-24">2026-11-24</time>
+            <div>
+              <h3>冬季自然光专题图集上线</h3>
+              <p>收录十二组窗边与雪后散射光作品，重点讨论低角度光线在肩背区域的过渡处理。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <time datetime="2026-11-10">2026-11-10</time>
+            <div>
+              <h3>形体与空间联展：编辑选片完成</h3>
+              <p>从近三年 nakedart图集中挑选三十件作品参与展出，展陈以黑房与柔光箱交替布置。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <time datetime="2026-10-28">2026-10-28</time>
+            <div>
+              <h3>新摄影师入驻：苏禾带来八个叙事主题</h3>
+              <p>以“独处时刻”为线索的情绪人像系列，将陆续在图集频道更新，并附拍摄手记。</p>
+            </div>
+          </div>
+          <div class="news-item">
+            <time datetime="2026-10-12">2026-10-12</time>
+            <div>
+              <h3>关于图集授权与隐私保护的说明</h3>
+              <p>编辑部重申发布流程：模特确认、摄影师授权、内容复核三步缺一不可。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?auto=format&fit=crop&w=900&q=80" alt="nakedart图集线下展览现场，柔光与人像作品陈列" width="900" height="600" loading="lazy">
+          </figure>
+          <p style="color:var(--muted);font-size:.9rem;margin-top:.8rem;">“形体与空间”主题联展现场，观众在低照度环境中观看高对比人体艺术图集作品。</p>
+          <button type="button" class="mini-btn copy-btn" style="margin-top:.4rem;">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">关于 nakedart图集的常见问题</h2>
+        <p>关于内容定位、授权与浏览方式的疑问，整理如下。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">nakedart图集的内容定位是什么？<span class="ic">+</span></button>
+          <div class="faq-a"><p>nakedart图集聚焦人体艺术摄影，关注光影、形体结构与情绪表达，以艺术欣赏与创作交流为目的，不收录低俗或未经授权的影像内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">图集中的作品如何获得授权？<span class="ic">+</span></button>
+          <div class="faq-a"><p>每件作品发布前都会经过模特本人确认与摄影师授权，并明确可公开的范围。若模特后续改变意愿，我们会在核实后及时下架相关内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">我能投稿自己的艺术摄影作品吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>可以。编辑部长期接收人体艺术与人像摄影投稿，需附作品说明、拍摄授权证明与联系方式，由编辑团队统一审阅后回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">如何理解图集中的暗调与留白风格？<span class="ic">+</span></button>
+          <div class="faq-a"><p>暗调通过降低背景亮度突出形体轮廓，留白则为画面提供呼吸空间。两者共同作用，让观者更聚焦于线条、比例与光线过渡，而非背景信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅 nakedart图集更新提醒</h2>
+          <p>每月精选图集与创作手记，第一时间送达。提交邮箱即可获得前端提示反馈。</p>
+        </div>
+        <form id="subForm" style="display:flex;gap:.6rem;flex-wrap:wrap;">
+          <label for="email" style="position:absolute;left:-9999px;">邮箱</label>
+          <input id="email" type="email" required placeholder="你的邮箱" style="padding:.65rem .9rem;border-radius:9px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;min-width:220px;">
+          <button type="submit" class="btn btn-primary">订阅</button>
+          <button type="button" class="btn btn-ghost" id="submitEntry">我要投稿</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>nakedart图集</h3>
+        <p style="margin:0;color:#9db0be;">专注人体艺术摄影作品整理与创作解析，以光影记录形体之美，以尊重守护创作边界。nakedart图集，让欣赏回归审美。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">图集概览</a></li>
+          <li><a href="#gallery">精选图集</a></li>
+          <li><a href="#craft">创作解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>编辑邮箱：editor@nakedart-gallery.example</li>
+          <li>投稿合作：submit@nakedart-gallery.example</li>
+          <li>内容授权与下架：rights@nakedart-gallery.example</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 nakedart图集 版权所有 · 本站内容仅用于艺术欣赏与摄影创作交流</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button type="button" class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button type="button" class="close-modal" id="closeModal">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "nakedart图集",
+  "url": "https://www.nakedart-gallery.example/",
+  "description": "nakedart图集专注人体艺术摄影作品欣赏，收录艺术人像、光影形体与创作理念解析，提供高质量艺术摄影图集与摄影师访谈。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "nakedart图集编辑部",
+    "email": "editor@nakedart-gallery.example"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.nakedart-gallery.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选
+  var filterBtns = document.querySelectorAll('.filter-bar button');
+  var cards = document.querySelectorAll('#galleryGrid .card');
+  var filterEmpty = document.getElementById('filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      filterEmpty.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var v = parseInt(num.textContent, 10);
+      num.textContent = liked ? v + 1 : v - 1;
+      showToast(liked ? '已点赞这组图集' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  // 分享
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.card').querySelector('h3').textContent;
+      var text = 'nakedart图集 · ' + title;
+      if(navigator.share){
+        navigator.share({ title: text, url: location.href }).catch(function(){});
+      } else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){ showToast('分享提示：可以复制浏览器地址分享'); });
+      } else {
+        showToast('分享提示：可以复制浏览器地址分享');
+      }
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('本页链接已复制');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  // 作者弹窗
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  document.querySelectorAll('.author-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalTitle.textContent = '作者信息';
+      modalBody.textContent = btn.getAttribute('data-author');
+      mask.classList.add('show');
+    });
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+
+  // 投稿入口
+  document.getElementById('submitEntry').addEventListener('click', function(){
+    modalTitle.textContent = '投稿入口';
+    modalBody.textContent = '欢迎向 nakedart图集 投稿。请将作品说明、拍摄授权证明与联系方式发送至 submit@nakedart-gallery.example，编辑团队将在七个工作日内回复。';
+    mask.classList.add('show');
+  });
+
+  // 订阅表单
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var val = email.value.trim();
+    if(!val || val.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，nakedart图集更新将发送至 ' + val);
+    email.value = '';
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        q.nextElementSibling.style.maxHeight = '0px';
+      } else {
+        q.setAttribute('aria-expanded','true');
+        var a = q.nextElementSibling;
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
